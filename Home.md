@@ -10,3 +10,5 @@ Run heroku run rake db:migrate
 
 Run heroku run rake db:seed if there is a seed 
 
+[Getting Started with Heroku, Postgres and PgAdmin](https://medium.com/@vapurrmaid/getting-started-with-heroku-postgres-and-pgadmin-run-on-part-2-90d9499ed8fb)
+
